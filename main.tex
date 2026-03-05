@@ -1,0 +1,68 @@
+\documentclass{imtalesthesis}
+
+% PDF metadata
+\hypersetup{
+   pdfauthor   = {Prénom NOM},
+   pdftitle    = {Th\`{e}se de doctorat de Prénom NOM},
+   pdfsubject  = {Titre de la thèse},
+   pdfkeywords = {mots-clés, séparés, par, des, virgules}
+ }
+
+\usepackage{biblatex}
+\addbibresource{references.bib}
+
+\makeatletter
+
+\begin{document}
+\pagenumbering{roman}
+
+\title{\protect\parbox{\textwidth}{\protect\centering Titre de la th\`ese}}
+\author{[Prénom NOM]}
+
+\directorA{[Nom(s) direction th\`ese]}
+%\directorB{[Nom second directeur.e]}
+% si deux personnes pour direction these, utiliser directorB et enlever %direction-2% dans le fichier couverture.sty aux lignes 12 et 88.
+%\directorB{[]}
+
+\date{[JJ mois année]}
+
+\thispagestyle{empty}
+
+\universityA{INSTITUT MINES-TÉLÉCOM (IMT) -}
+\universityB{\'ECOLE NATIONALE SUP\'ERIEURE DES MINES D’AL\`ES (IMT MINES AL\`ES)}
+\doctoral{[nom ED]}
+\researchunit{[Nom de l'unit\'e de recherche]}
+\specialisation{[intitulé du diplôme]}
+\universite{[nom de l'universite tutelle de l'ED]}
+\jury{Prénom NOM}{Titre}{Établissement}{Statut jury}
+\jury{Prénom NOM}{Titre}{Établissement}{Statut jury}
+\jury{Prénom NOM}{Titre}{Établissement}{Statut jury}
+\jury{Prénom NOM}{Titre}{Établissement}{Statut jury}
+\jury{Prénom NOM}{Titre}{Établissement}{Statut jury}
+\jury{Prénom NOM}{Titre}{Établissement}{Statut jury}
+\jury{Prénom NOM}{Titre}{Établissement}{Statut jury}
+
+% \xshiftlogos => écartement entre les 2 logos
+\xshiftlogos{5cm}
+% \yshiftlogos => Hauteur des logos sous le jury
+\yshiftlogos{25.5cm}
+
+\maketitle
+
+\cleardoublepage
+
+\input{chapters/acknowledgement}
+\tableofcontents
+\listoffigures
+\listoftables
+
+\cleardoublepage
+\pagenumbering{arabic}
+
+\input{chapters/chapter1}
+\input{chapters/chapter2}
+
+\printbibliography
+
+\end{document}
+
